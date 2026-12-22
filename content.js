@@ -15,7 +15,7 @@ window.C = {
   },
   experience: [
     {
-      role: "Engagement Analyst", org: "SuperHuman Race", when: "Feb 2025 – Present",
+      role: "AI Product Associate", org: "SuperHuman Race", when: "Feb 2025 – Present",
       text: "Built CSR analytics dashboards covering 100+ social projects mapped to the UN SDGs, and an LLM-backed query system that combines RAG with structured knowledge-base retrieval."
     }
   ],
