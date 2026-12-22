@@ -11,7 +11,7 @@ window.C = {
     github: "https://github.com/BlaiseGonsalves93",
     social: "https://www.linkedin.com/in/blaise-gonsalves/",
     email: "blaisegonsalves2@gmail.com",
-    resume: "assets/BlaiseGonsalves_Resume.pdf"
+    resume: "assets/BlaiseGonsalves_Resume.pdf" 
   },
   experience: [
     {
