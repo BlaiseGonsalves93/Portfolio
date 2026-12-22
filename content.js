@@ -43,14 +43,14 @@ window.C = {
       details: "In active development. It has three modes: Think (discussion only), Plan (a structured plan) and Build (works autonomously and changes files inside the chosen directory). It uses separate models for each mode and keeps each chat's context separate unless asked. The main challenge is keeping small local models on task and out of repeated read and edit loops."
     },
     {
-      name: "Krestal (in progress)",
-      text: "A product that checks whether a company’s AI system or agent is safe to trust, with automated grading, human review, tests, attacks and reports.",
-      tech: "Side project"
-    },
-    {
       name: "Image-to-Text OCR Scanner",
       text: "Pipeline that extracts structured text from scanned images and document photos.",
       tech: "Python · Tesseract · OpenCV"
+    },
+    {
+      name: "Krestal (in progress)",
+      text: "A product that checks whether a company’s AI system or agent is safe to trust, with automated grading, human review, tests, attacks and reports.",
+      tech: "Side project"
     }
   ],
   // Extra answers for recruiter questions
